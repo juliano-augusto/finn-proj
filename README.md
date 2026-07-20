@@ -1,2 +1,1 @@
-# finn-proj
-Projeto yolov8 para fpga com o framework finn
+Projeto yolov8 quantizado para fpga com o framework finn
